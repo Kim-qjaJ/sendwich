@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+CONTENTS=$(CDPATH= cd -P "${0%/*}/.." && /bin/pwd -P)
+case "${1-}" in -psn_*) shift ;; esac
+exec "$CONTENTS/runtime/Contents/Home/bin/java" \
+    "-Dsendwich.app=${CONTENTS%/*}" \
+    -Dfile.encoding=UTF-8 -Xdock:name=Sendwich \
+    "-Xdock:icon=$CONTENTS/Resources/Sendwich.icns" \
+    -jar "$CONTENTS/Resources/Sendwich.jar" "$@"

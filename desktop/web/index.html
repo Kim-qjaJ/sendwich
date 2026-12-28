@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>센드위치</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ed571b' d='M3 20Q1 18 4 15L24 4Q26 3 29 5L36 12Q39 15 35 17L14 28Z M2 24L14 32L37 20V26L14 38L2 30Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M10 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v3M13 15l3.5-3.5L20 15M16.5 12v9"/></symbol>
+    <symbol id="i-remote" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8M12 18v4M7 9h10l-2.5-2.5M17 13H7l2.5 2.5"/></symbol>
+    <symbol id="i-duplex" viewBox="0 0 24 24"><path d="M3 7h17l-4-4M21 17H4l4 4"/></symbol>
+    <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 2v9M6.4 5a9 9 0 1 0 11.2 0"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.2 2.8c-1 .5-1.2 1-1.2 2M12 17h.01"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-drive" viewBox="0 0 24 24"><path d="M2 14 5 5a2 2 0 0 1 2-1.4h10A2 2 0 0 1 19 5l3 9"/><rect x="2" y="12" width="20" height="8" rx="2.5"/><path d="M6 16h.1M10 16h.1M15 16h3"/></symbol>
+    <symbol id="i-plusfolder" viewBox="0 0 24 24"><path d="M2 18V6a2 2 0 0 1 2-2h5l2.5 3H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM9 13.5h6M12 10.5v6"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM14 2v6h6M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m4 20 6-6 2 2 4-5 5 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/></symbol>
+    <symbol id="i-lan" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="6" rx="1.5"/><rect x="2" y="16" width="8" height="6" rx="1.5"/><rect x="14" y="16" width="8" height="6" rx="1.5"/><path d="M12 8v4M6 16v-4h12v4"/></symbol>
+    <symbol id="i-tail" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><circle cx="5" cy="5" r="2.2" opacity=".35"/><circle cx="12" cy="5" r="2.2"/><circle cx="19" cy="5" r="2.2" opacity=".35"/><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/><circle cx="5" cy="19" r="2.2" opacity=".35"/><circle cx="12" cy="19" r="2.2" opacity=".35"/><circle cx="19" cy="19" r="2.2" opacity=".35"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 14 4-4M9 8l2-2 1.8-1.8a5 5 0 0 1 7 7L16 15M8 9l-3.8 3.8a5 5 0 0 0 7 7L15 16"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><path d="M10 13a6 6 0 1 1 3 3l-3 3H7v3H2v-5Z"/><circle cx="16.5" cy="7.5" r="1"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4 10 14M8 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12c4-10 16-10 20 0-4 10-16 10-20 0Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-hidden" viewBox="0 0 24 24"><path d="m3 3 18 18M9 5.3Q17 3 22 12l-2.3 3M6 7q-3 2-4 5 4 9 14 6M9.7 10a3 3 0 0 0 4.3 4.3"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+    <symbol id="i-add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 9a8.5 8.5 0 1 0 .2 5M20 4v5h-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8M12 18v4"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 17h.01"/></symbol>
+  </svg>
+
+  <aside class="sidebar">
+    <div class="brand">
+      <svg viewBox="0 0 44 42" width="40" height="40" aria-hidden="true">
+        <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2">
+          <path fill="#ff7833" stroke="#dc4f10" d="M3 23.5 30 12l11 9v5c0 1.4-.9 2.6-2.2 3.2l-20 9a5 5 0 0 1-5-.5l-9-6.5A4 4 0 0 1 3 28Z"/>
+          <path fill="#fbf7e7" stroke="#dc4f10" d="m4.2 21 25-11 11 9c1.2 1 1 2.8-.5 3.5L18.5 32a5 5 0 0 1-5-.5l-9.8-7c-1.4-1-1-3 .5-3.5Z"/>
+          <path fill="#79a447" stroke="#69953d" d="m3 16 37-3 .8 3.5c1 3.8-4 2.3-5.5 5s-5.5.5-7 3c-2 3.3-5 .5-7 3s-5 2.6-7 1c-2-1.7-4 0-6-3.5-1.5-2.5-6-1.5-5.8-5Z"/>
+          <path fill="#ffb949" stroke="#dc4f10" d="m3.7 13.4 21.5-10a5 5 0 0 1 4.8.5l9.7 6.8c2 1.5 1.8 4.4-.5 5.5L18.5 25.5a5 5 0 0 1-5-.5l-10-7c-1.7-1.2-1.6-3.8.2-4.6Z"/>
+          <path stroke="#fff5cd" d="m13.5 15 1.5-.7M20.5 16l1.5-.7M23 10l1.5-.7M29 12l1.5-.7"/>
+        </g>
+      </svg>
+      센드위치
+    </div>
+    <nav aria-label="기능">
+      <button class="nav-item" id="nav-share" aria-current="page"><svg><use href="#i-share"/></svg>내 폴더 공유<span class="dot" hidden></span></button>
+      <button class="nav-item" id="nav-remote"><svg><use href="#i-remote"/></svg>원격 탐색<span class="dot" hidden></span></button>
+    </nav>
+    <div class="side-footer">
+      <div class="my-device"><svg><use href="#i-monitor"/></svg><div><span>내 기기</span><strong id="device"></strong></div></div>
+      <button id="quit" class="text-btn" aria-label="앱 종료" title="앱 종료"><svg><use href="#i-power"/></svg><span>앱 종료</span></button>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <h1 id="heading">내 폴더 공유</h1><span id="status" class="badge">확인 중</span>
+      <button class="text-btn" id="help"><svg><use href="#i-help"/></svg>사용 방법</button>
+    </header>
+    <div id="offline" class="notice" role="alert" hidden><span></span><button id="retry" class="btn small">다시 연결</button></div>
+
+    <section id="share" hidden>
+      <p class="subtitle" id="share-summary">다른 기기에서 이 컴퓨터의 파일을 가져오거나 보낼 수 있어요.</p>
+      <div id="mac-install" hidden>
+        <svg aria-hidden="true"><use href="#i-monitor"/></svg>
+        <div role="status">
+          <strong id="mac-install-title">Mac에 설치하고 로그인할 때 자동으로 공유하세요</strong>
+          <p class="hint" id="mac-install-hint">이 계정의 응용 프로그램 폴더(~/Applications)에 센드위치를 복사해요. 설치한 앱에서 공유할 기기를 선택할 수 있어요.</p>
+        </div>
+        <button class="btn small primary" id="install" aria-describedby="mac-install-hint">Mac에 설치</button>
+        <button class="btn small" id="install-quit" hidden>앱 종료</button>
+      </div>
+      <div class="duplex-bar" id="paired" hidden>
+        <svg aria-hidden="true"><use href="#i-duplex"/></svg>
+        <span id="paired-text" role="status"></span>
+        <button class="btn small" id="open-paired">원격 탐색<svg><use href="#i-arrow"/></svg></button>
+      </div>
+      <div class="panel">
+        <div class="hero">
+          <div class="choice">
+            <div id="scope" role="radiogroup" aria-label="공유 범위">
+              <label><input type="radio" name="scope" id="scope-folder" checked><span><svg><use href="#i-folder"/></svg>선택한 폴더</span></label>
+              <label><input type="radio" name="scope" id="scope-drives"><span><svg><use href="#i-drive"/></svg>전체 드라이브</span></label>
+            </div>
+            <h2 id="folder-name">공유할 폴더를 선택하세요</h2>
+            <p id="folder-path">선택한 폴더와 하위 폴더를 공유합니다.</p>
+            <div id="drive-warning" hidden>
+              <svg aria-hidden="true"><use href="#i-flag"/></svg>
+              <span id="manual-warning">같은 Tailscale 계정의 기기와 연결 키를 가진 기기에서 <b>숨김 파일까지</b> 볼 수 있어요.</span>
+              <span id="auto-warning" hidden>지정한 기기에서만 <b>숨김 파일까지</b> 볼 수 있어요. 파일을 추가하거나 수정할 수 없어요.</span>
+            </div>
+            <button class="btn primary" id="choose"><svg><use href="#i-folder"/></svg><span>폴더 선택</span></button>
+            <button class="btn" id="test" hidden><svg><use href="#i-open"/></svg>이 기기에서 열어보기</button>
+          </div>
+          <svg class="hero-art" viewBox="0 0 310 179" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffebc7"/></linearGradient>
+              <linearGradient id="front" x2="0" y2="1"><stop stop-color="#ffb449"/><stop offset="1" stop-color="#ff8436"/></linearGradient>
+              <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#fee3bd"/></linearGradient>
+            </defs>
+            <g stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="139" cy="148" rx="108" ry="9" fill="#f1b671" opacity=".22"/>
+              <path d="M77 99C14 90 35 43 75 48m129 36c90-80 112 51 38 40" stroke="#f89049" stroke-width="2.5" stroke-dasharray="3 7"/>
+              <path d="M85 141 66 51q-2-11 8-12l37-4q7-.5 11 4l11 11 62-7q9-1 10 9l10 82Z" fill="#ff802c" stroke="#ca5919" stroke-width="2"/>
+              <g transform="rotate(9 144 85)">
+                <rect x="107" y="19" width="83" height="110" rx="6" fill="url(#paper)" stroke="#e7a667" stroke-width="2"/>
+                <path d="M121 33h40M121 42h53" stroke="#ffd5a1" stroke-width="3"/>
+              </g>
+              <g transform="rotate(-9 132 80)">
+                <rect x="88" y="40" width="94" height="87" rx="6" fill="url(#paper)" stroke="#e7a667" stroke-width="2"/>
+                <path d="M101 54h31M101 63h61" stroke="#ffd5a1" stroke-width="3"/>
+              </g>
+              <path d="M83 142 91 80q1-8 10-8l116-6q10-.6 8 10l-10 60q-1 8-11 8l-110 5q-9 .3-11-7Z" fill="url(#front)" stroke="#ca5919" stroke-width="2.3"/>
+              <path d="M88 136 96 81q.5-5 6-5l113-6" stroke="#ffd28a" stroke-width="2.5"/>
+              <g stroke="#fff7e1" stroke-width="5"><path d="m138 100 31-2-8-8M166 112l-31 2 9 8"/></g>
+              <g stroke="#915c34" stroke-width="2">
+                <path d="M14 133V94q0-6 6-6h53q6 0 6 6v39Z" fill="url(#screen)"/>
+                <path d="M7 133h79l-3 4q-2 3-6 3H16q-5 0-7-3Z" fill="#ffce94"/>
+                <path d="M31 117h32" stroke="#ffc596" stroke-width="3"/>
+                <path d="M37 107h20" stroke="#ffaa63" stroke-width="3"/>
+                <g transform="rotate(12 237 117)">
+                  <rect x="217" y="83" width="40" height="70" rx="7" fill="url(#screen)"/>
+                  <path d="M231 89h12m-10 58h8"/>
+                  <path d="M229 119h16l-6 6m6-6-6-6" stroke-width="3" stroke="#fc8233"/>
+                </g>
+              </g>
+              <path d="M29 33v12m-6-6h12M235 23v16m-8-8h16M275 92v10m-5-5h10" stroke="#f99344" stroke-width="2.5"/>
+            </g>
+          </svg>
+        </div>
+        <div class="settings">
+          <label class="switch"><input id="write" type="checkbox" checked><span></span>업로드 허용</label>
+          <label class="port">포트<input id="port" type="number" min="1" max="65535" required value="47821"></label>
+          <button class="btn primary" id="start" disabled><svg><use href="#i-play"/></svg><span>공유 시작</span></button>
+          <button class="btn danger" id="stop" hidden><svg><use href="#i-stop"/></svg><span>공유 중지</span></button>
+        </div>
+      </div>
+      <div class="section-title"><h2>연결 정보</h2><button class="text-btn" id="refresh-local"><svg><use href="#i-refresh"/></svg>새로고침</button></div>
+      <div class="panel">
+        <div id="tail-address"></div>
+        <details id="lan">
+          <summary>내부망 · 연결 키 사용</summary>
+          <div class="data-row" id="key-row" hidden>
+            <span class="label"><svg><use href="#i-key"/></svg>연결 키</span>
+            <div class="value"><input type="password" class="mono" readonly id="key" autocomplete="off" aria-label="이 기기의 연결 키">
+              <button class="icon-btn" id="reveal" aria-label="연결 키 보기" title="연결 키 보기"><svg><use href="#i-eye"/></svg></button>
+              <button class="icon-btn" id="copy-key" aria-label="연결 키 복사" title="연결 키 복사"><svg><use href="#i-copy"/></svg></button>
+            </div>
+          </div>
+          <div id="addresses"></div>
+          <p class="hint" id="lan-hint">내부망 링크에는 연결 키가 들어 있어요. 본인 기기에만 전달하세요.</p>
+        </details>
+      </div>
+      <p id="network-hint" class="hint"></p>
+      <div id="startup-row" hidden>
+        <label class="switch"><input id="startup" type="checkbox" aria-describedby="startup-hint"><span></span><b id="startup-label">로그인 시 자동 실행</b></label>
+        <p id="startup-hint" class="hint">브라우저를 열지 않고 작업 표시줄의 알림 영역에서 실행해요.</p>
+        <p id="mac-access-hint" class="hint" hidden>자동 실행이 안 되면 시스템 설정 → 일반 → 로그인 항목 및 확장 프로그램을 확인하세요. 개인정보 보호 및 보안 → 파일 및 폴더에서 허용한 범위에 따라 일부 파일이 보이지 않을 수 있어요.</p>
+        <div id="auto-settings" hidden>
+          <label for="auto-device"><svg aria-hidden="true"><use href="#i-drive"/></svg>전체 드라이브 자동 공유</label>
+          <p class="hint" id="auto-hint">같은 계정의 Tailscale 기기를 최대 두 대까지 선택하세요. 선택한 기기에서는 <b>숨김 파일을 포함한 전체 드라이브</b>를 읽고 원하는 파일을 가져올 수 있어요. 변경 사항을 적용하면 즉시 읽기 전용으로 공유하고 로그인할 때마다 다시 시작해요.</p>
+          <div class="auto-controls">
+            <select id="auto-device" aria-label="첫 번째 공유 기기" aria-describedby="auto-hint auto-status"></select>
+            <select id="auto-extra" aria-label="두 번째 공유 기기 (선택 사항)" aria-describedby="auto-hint auto-status"></select>
+            <button class="btn small primary" id="auto-apply" disabled>자동 공유 켜기</button>
+            <button class="btn small danger" id="auto-disable" hidden>자동 공유 끄기</button>
+          </div>
+          <p class="hint" id="auto-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="remote" hidden>
+      <div id="connect-area">
+        <p class="subtitle">직접 연결한 기기는 자동으로 저장돼요. 다른 기기를 열어도 기존 연결은 유지됩니다.</p>
+        <div id="devices" hidden>
+          <div class="section-title">
+            <h2>내 기기</h2>
+            <button class="btn small" id="add-device"><svg aria-hidden="true"><use href="#i-add"/></svg>기기 추가</button>
+          </div>
+          <ul class="panel" id="device-list" aria-label="연결 중인 기기와 저장한 기기"></ul>
+          <p class="hint" id="device-notice" role="status"></p>
+        </div>
+        <div class="section-title" id="new-device-title"><h2>기기 연결</h2></div>
+        <div class="connect-grid panel" id="new-device">
+          <form id="connect-form" autocomplete="off">
+            <label for="address">연결 주소 또는 링크</label>
+            <input type="text" id="address" placeholder="100.80.0.10:47821 또는 sendwich://…" autocomplete="off" spellcheck="false" autocapitalize="none" required>
+            <details id="key-entry">
+              <summary>내부망 연결 키 입력</summary>
+              <div class="input-row">
+                <input type="password" id="password" aria-label="연결 키" placeholder="공유 기기에서 복사한 연결 키" autocomplete="off" spellcheck="false" autocapitalize="none">
+                <button type="button" class="icon-btn" id="show-password" aria-label="연결 키 보기" title="연결 키 보기"><svg><use href="#i-eye"/></svg></button>
+              </div>
+            </details>
+            <div id="duplex-choice" hidden>
+              <label class="switch"><input id="duplex" type="checkbox" aria-describedby="duplex-scope" checked><span></span>양방향 연결</label>
+              <p id="duplex-scope" class="hint"></p>
+            </div>
+            <p id="duplex-later" class="hint">서로의 파일을 보려면 이 기기에서도 <button type="button" id="prepare-share">내 폴더 공유</button>를 시작하세요. 연결 후에도 설정할 수 있어요.</p>
+            <p id="duplex-auto" class="hint" hidden>자동 공유 중에는 지정한 기기에서 이 컴퓨터로 연결할 때 양방향 연결을 켤 수 있어요.</p>
+            <button id="connect" class="btn primary">폴더 연결<svg><use href="#i-arrow"/></svg></button>
+            <p class="hint" id="approval-hint" role="status" hidden>Android로 연결 중이면 휴대폰의 공유 화면에서 이 기기를 허용하세요.</p>
+          </form>
+          <div class="connect-info">
+            <div class="peer-title">
+              <h2><svg aria-hidden="true"><use href="#i-tail"/></svg>내 Tailscale 기기</h2>
+              <button id="refresh-peers" class="icon-btn" title="기기 새로고침" aria-label="기기 새로고침"><svg><use href="#i-refresh"/></svg></button>
+            </div>
+            <p id="peers-hint" class="hint"></p>
+            <div id="peers" role="group" aria-label="연결할 기기"></div>
+            <p class="hint">내부망에서는 상대 기기의 <b>내부망 링크</b>를 붙여 넣으면 연결 키가 자동으로 입력됩니다.</p>
+            <button id="test-remote" class="text-btn accent" hidden>내 공유 폴더 열기<svg><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <nav id="device-nav" aria-label="기기 전환" hidden>
+        <button id="device-back" class="text-btn accent"><svg aria-hidden="true"><use href="#i-back"/></svg>내 기기</button>
+        <div id="device-tabs"></div>
+      </nav>
+      <div id="waiting-peer" class="device-bar" hidden>
+        <svg aria-hidden="true"><use href="#i-remote"/></svg>
+        <div><h2 id="waiting-name"></h2><p id="waiting-detail" class="hint" role="status"></p></div>
+        <button class="btn small" id="retry-peer">다시 열기</button>
+        <button class="btn small" id="retry-root" hidden>처음부터 열기</button>
+        <button class="btn small" id="forget-peer">연결 해제</button>
+      </div>
+      <div id="browser" hidden>
+        <div class="device-bar">
+          <svg><use href="#i-remote"/></svg><div><h2 id="peer"></h2><span id="peer-address" class="mono"></span></div>
+          <span class="badge" id="read-only" hidden>읽기 전용</span>
+          <button class="btn small" id="disconnect">연결 해제</button>
+        </div>
+        <div class="duplex-bar" id="offer" hidden>
+          <svg aria-hidden="true"><use href="#i-duplex"/></svg>
+          <span id="offer-text"></span>
+          <button class="btn small" id="offer-action"></button>
+        </div>
+        <div class="toolbar">
+          <label class="search"><svg><use href="#i-search"/></svg><input type="search" placeholder="현재 폴더에서 검색" id="search" aria-label="현재 폴더에서 검색"></label>
+          <button class="btn" id="mkdir"><svg><use href="#i-plusfolder"/></svg>새 폴더</button>
+          <button class="btn primary" id="upload"><svg><use href="#i-upload"/></svg>파일 보내기</button>
+          <input type="file" multiple id="files" hidden>
+        </div>
+        <div class="panel files-panel">
+          <div class="path-row">
+            <nav id="crumbs" aria-label="폴더 경로"></nav>
+            <button class="icon-btn" title="목록 새로고침" aria-label="목록 새로고침" id="refresh"><svg><use href="#i-refresh"/></svg></button>
+          </div>
+          <div id="selection" hidden><span></span><button class="btn small" id="clear">선택 해제</button><button id="get" class="btn primary small"><svg><use href="#i-download"/></svg>가져오기</button></div>
+          <table>
+            <thead><tr>
+              <th class="check"><input type="checkbox" id="select-all" aria-label="현재 페이지의 항목 전체 선택"></th>
+              <th><button data-sort="name" class="text-btn">이름<svg><use href="#i-sort"/></svg></button></th>
+              <th class="size"><button data-sort="size" class="text-btn">크기<svg><use href="#i-sort"/></svg></button></th>
+              <th class="date"><button data-sort="modified" class="text-btn">수정일<svg><use href="#i-sort"/></svg></button></th>
+              <th class="actions" aria-label="가져오기"></th>
+            </tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <nav id="pages" aria-label="목록 페이지" hidden>
+            <button class="btn small" id="prev-page">이전</button>
+            <span aria-live="polite"></span>
+            <button class="btn small" id="next-page">다음</button>
+          </nav>
+          <div id="empty" hidden><svg><use href="#i-folder"/></svg><strong></strong><p></p></div>
+          <div class="drop" hidden><svg><use href="#i-upload"/></svg>여기에 파일을 놓아 보내세요</div>
+        </div>
+        <p class="hint" id="summary" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="closed" hidden><p class="subtitle">센드위치를 종료했어요. 이 탭을 닫아도 됩니다.</p></section>
+  </main>
+
+  <section id="transfer" class="panel" hidden>
+    <div class="dialog-title"><h2 aria-live="polite"></h2>
+      <button class="text-btn" id="cancel">취소</button><button class="icon-btn" id="hide-transfer" aria-label="닫기"><svg><use href="#i-x"/></svg></button>
+    </div>
+    <p id="transfer-name"></p>
+    <progress max="1" value="0" aria-label="진행률"></progress>
+    <ul></ul>
+  </section>
+  <dialog id="guide">
+    <div class="dialog-title"><h2>센드위치 사용 방법</h2><button class="icon-btn close" aria-label="닫기"><svg><use href="#i-x"/></svg></button></div>
+    <ol>
+      <li><b>사용할 기기를 연결하세요.</b> 같은 계정으로 Tailscale에 로그인하세요. 내부망으로도 연결할 수 있어요.</li>
+      <li><b>공유 범위를 고르세요.</b> 내 폴더 공유에서 폴더 하나를 고르거나 전체 드라이브를 선택하세요. Android에서는 전체 저장소를 선택하고 요청된 권한을 확인하세요.</li>
+      <li><b>공유를 시작하세요.</b> 다른 기기에서 파일을 추가하려면 업로드를 허용하세요. 전체 드라이브는 처음에 읽기 전용으로 설정됩니다.</li>
+      <li><b>로그인할 때 자동으로 공유하려면</b> 수동 공유를 중지하고 로그인 시 자동 실행을 켜세요. 전체 드라이브를 읽을 수 있는 기기를 두 대까지 지정할 수 있어요. 두 컴퓨터에서 서로의 파일을 가져오려면 각각 상대 컴퓨터를 추가하세요.</li>
+      <li><b>한쪽에서 연결하세요.</b> 원격 탐색에서 내 Tailscale 기기를 고르거나 주소를 입력하고 폴더 연결을 누르세요. Android에 연결 요청이 뜨면 기기를 확인하고 허용하세요. 양쪽에서 공유 중이면 양방향 연결을 켜고 한 번만 연결하면 돼요.</li>
+      <li><b>다른 기기로 이동하세요.</b> 폴더 위에서 ‘내 기기’를 누르면 연결을 유지한 채 기기를 추가하거나 저장한 기기를 열 수 있어요. 기기 이름을 눌러 마지막에 보던 폴더로 돌아가세요. 내부망 접속 키는 저장하지 않아요.</li>
+      <li><b>나중에 서로 공유할 수도 있어요.</b> 먼저 연결한 기기에서 내 폴더 공유를 시작한 뒤, 원격 탐색에서 양방향 연결을 누르세요. 각자 설정한 공유 범위와 권한이 유지됩니다.</li>
+      <li><b>필요한 파일을 선택하세요.</b> 가져오기를 누르면 이 기기에 저장됩니다. 파일 보내기로 현재 폴더에 파일을 추가할 수 있어요.</li>
+    </ol>
+    <p class="hint">Tailscale 링크에는 주소만 들어 있어요. 내부망 링크에는 키도 들어 있으니 본인 기기에만 전달하세요. 탭을 닫아도 앱은 실행되므로 작업을 마치면 공유를 중지하세요.</p>
+  </dialog>
+  <dialog id="new-folder">
+    <form>
+      <div class="dialog-title"><h2>새 폴더</h2><button type="button" class="icon-btn close" aria-label="닫기"><svg><use href="#i-x"/></svg></button></div>
+      <input type="text" id="dirname" aria-label="새 폴더 이름" placeholder="폴더 이름" autocomplete="off" required maxlength="255">
+      <p class="error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" class="btn close">취소</button><button id="create" class="btn primary">만들기</button></div>
+    </form>
+  </dialog>
+  <dialog id="exit">
+    <h2>센드위치를 종료할까요?</h2><p>공유와 원격 연결, 진행 중인 전송이 모두 중단됩니다.</p>
+    <div class="dialog-actions"><button type="button" class="btn close">취소</button><button class="btn primary" id="confirm-quit">종료</button></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

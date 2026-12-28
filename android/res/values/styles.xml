@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Sendwich" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FBF8F1</item>
+        <item name="android:statusBarColor">#FBF8F1</item>
+        <item name="android:navigationBarColor">#FBF8F1</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#B84314</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

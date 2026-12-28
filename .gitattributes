@@ -1,0 +1,4 @@
+* text=auto eol=lf
+packaging/mac/Sendwich text eol=lf
+packaging/mac/Sendwich-combined text eol=lf
+packaging/windows/README.ko.txt text eol=crlf
